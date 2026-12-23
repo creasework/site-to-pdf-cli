@@ -30,15 +30,15 @@ Need fresh PDFs, visual diffs, or tamper-evident legal captures every hour, day,
 
 ### Plans (EUR — 2 Months Free on Annual)
 
-| Plan | Monthly | Annual | What you get |
+| Plan | Monthly *(FOUNDING20 × 3 mo)* | Annual | What you get |
 | :--- | ---: | ---: | :--- |
 | One-off Site Job | €3 / €7 | — | Single export (`≤50` pages `€3` · `51–300` pages `€7`, no account needed) |
-| Starter | **€15/mo** | €150/yr | 3,000 credits/mo · 3 scheduled snapshots · 51 MCP tools · 10 monitors |
-| Pro *(Most Popular)* | **€39/mo** | €390/yr | 15,000 credits/mo · 30 scheduled snapshots · **ProofVault RFC 3161 (12-mo retention)** · 50 monitors |
-| Agency | **€129/mo** | €1,290/yr | 75,000 credits/mo · 200 scheduled snapshots · **ProofVault RFC 3161 (36-mo retention)** · 200 monitors |
+| Starter | **€12/mo** *(reg. €15)* | €150/yr | 3,000 credits/mo · 3 scheduled snapshots · 51 MCP tools · 10 monitors |
+| Pro *(Most Popular)* | **€31.20/mo** *(reg. €39)* | €390/yr | 15,000 credits/mo · 30 scheduled snapshots · **ProofVault RFC 3161 (12-mo retention)** · 50 monitors |
+| Agency | **€103.20/mo** *(reg. €129)* | €1,290/yr | 75,000 credits/mo · 200 scheduled snapshots · **ProofVault RFC 3161 (36-mo retention)** · 200 monitors |
 
 *One-time prepaid credit packs also available: €9 / 1,500 · €29 / 6,000 · €79 / 20,000 (never expire).*
-**1-Click Subscribe:** [Starter €15/mo](https://shotmint.creasework.com/buy/instant?pack=starter_monthly&ref=github) · [**Pro €39/mo**](https://shotmint.creasework.com/buy/instant?pack=pro_monthly&ref=github) · [Agency €129/mo](https://shotmint.creasework.com/buy/instant?pack=agency_monthly&ref=github) · [All plans](https://shotmint.creasework.com/pricing) · [51-tool OAuth 2.1 MCP server](https://shotmint.creasework.com/mcp-server).
+**Plans (`FOUNDING20` -20% × 3 mo auto-applied):** [Starter €12/mo](https://shotmint.creasework.com/pricing?ref=github) · [**Pro €31.20/mo**](https://shotmint.creasework.com/pricing?ref=github) · [Agency €103.20/mo](https://shotmint.creasework.com/pricing?ref=github) · [All plans](https://shotmint.creasework.com/pricing?ref=github) · [51-tool OAuth 2.1 MCP server](https://shotmint.creasework.com/mcp-server).
 
 ## Programmatic SDKs & MCP
 - Official Node.js & Python SDKs: [`creasework/shotmint-sdk`](https://github.com/creasework/shotmint-sdk)
