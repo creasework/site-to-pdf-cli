@@ -3,10 +3,10 @@
 Turn a whole website into one PDF. It runs on your computer, it is free, and nothing is sent anywhere.
 
 ```bash
-npx github:creasework/site-to-pdf https://docs.example.com
+npx @creasework/site-to-pdf https://docs.example.com
 ```
 
-![The table of contents and a captured page](example.png)
+![The table of contents and a captured page](https://raw.githubusercontent.com/creasework/site-to-pdf/main/example.png)
 
 You get a single file with:
 
@@ -21,19 +21,19 @@ You need [Node.js](https://nodejs.org) 20 or later, and Google Chrome or Microso
 
 ```bash
 # Only one part of a site
-npx github:creasework/site-to-pdf https://example.com/guide/ -o guide.pdf
+npx @creasework/site-to-pdf https://example.com/guide/ -o guide.pdf
 
 # See which pages would be captured, without capturing them
-npx github:creasework/site-to-pdf https://example.com --list
+npx @creasework/site-to-pdf https://example.com --list
 
 # Leave out the blog, take up to 500 pages, print on Letter paper
-npx github:creasework/site-to-pdf https://example.com --exclude /blog/ --max 500 --format Letter
+npx @creasework/site-to-pdf https://example.com --exclude /blog/ --max 500 --format Letter
 
 # A site behind a login: send your own header or cookie, to that site only
-npx github:creasework/site-to-pdf https://wiki.example.com --header "Cookie: session=..."
+npx @creasework/site-to-pdf https://wiki.example.com --header "Cookie: session=..."
 
 # Remove a sidebar, and give slow pages two more seconds
-npx github:creasework/site-to-pdf https://example.com --hide ".sidebar" --wait 2000
+npx @creasework/site-to-pdf https://example.com --hide ".sidebar" --wait 2000
 ```
 
 ## Options
@@ -59,7 +59,7 @@ npx github:creasework/site-to-pdf https://example.com --hide ".sidebar" --wait 2
 
 ```js
 import { writeFile } from 'node:fs/promises';
-import { siteToPdf } from 'site-to-pdf';
+import { siteToPdf } from '@creasework/site-to-pdf';
 
 const { bytes, captured, failed } = await siteToPdf('https://docs.example.com', { max: 50 });
 await writeFile('docs.pdf', bytes);

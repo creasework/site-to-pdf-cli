@@ -1,16 +1,44 @@
 {
-  "name": "site-to-pdf",
+  "name": "@creasework/site-to-pdf",
   "version": "1.0.0",
   "description": "Turn a whole website into one PDF, with bookmarks, a table of contents and links that jump inside the file. Runs on your computer.",
   "type": "module",
-  "bin": { "site-to-pdf": "bin/site-to-pdf.js" },
+  "bin": {
+    "site-to-pdf": "bin/site-to-pdf.js"
+  },
   "exports": "./src/index.js",
-  "files": ["bin", "src", "README.md", "LICENSE"],
-  "engines": { "node": ">=20" },
-  "scripts": { "test": "node --test test/*.test.js" },
-  "keywords": ["website-to-pdf", "site-to-pdf", "docs-to-pdf", "html-to-pdf", "sitemap", "crawler", "pdf", "archive", "cli", "offline"],
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "website-to-pdf",
+    "site-to-pdf",
+    "docs-to-pdf",
+    "html-to-pdf",
+    "sitemap",
+    "crawler",
+    "pdf",
+    "archive",
+    "cli",
+    "offline"
+  ],
   "author": "Creasework (https://creasework.com)",
   "license": "MIT",
-  "repository": { "type": "git", "url": "git+https://github.com/creasework/site-to-pdf.git" },
-  "dependencies": { "pdf-lib": "^1.17.1", "playwright-core": "^1.50.0" }
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/creasework/site-to-pdf.git"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.50.0"
+  }
 }
